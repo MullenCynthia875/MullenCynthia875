@@ -1,16 +1,25 @@
-## Hi there 👋
+# Morning, I'm MullenCynthia875 🔧
 
-<!--
-**MullenCynthia875/MullenCynthia875** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Graphics programmer · Go & PostgreSQL
 
-Here are some ideas to get you started:
+> Yo! I'm an open-source maintainer. Big on kernel hacking. Latvian & Swedish speaker. 👋 🔧
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Which languages do you speak?**
+Lithuanian & Catalan speaker.
+
+**What do you do?**
+I'm a graphics programmer. Probably debugging something. Based in Kosice.
+
+**What do you work with?**
+C++ & Python, Kotlin & Android, Python & PyTorch, TypeScript, JavaScript & React.
+
+**What are you interested in?**
+Mostly self-hosting and databases.
+
+**Any fun fact?**
+My first program was a calculator in BASIC.
+
+**What do you do outside of code?**
+Loves martial arts. A firm believer in good documentation.
+
+_Have a good one!_
